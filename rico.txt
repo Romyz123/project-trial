@@ -1,0 +1,46 @@
+rico/
+└─ public/
+   ├─ index.php                 ← public home (shows approved products by category)
+   ├─ product.php               ← public product detail (later)
+   ├─ cart.php                  ← customer-only (later)
+   ├─ uploads/                  ← product images (writable)
+   ├─ assets/
+   │   └─ validate.js
+   ├─ auth/                     ← PUBLIC (no guards)
+   │   ├─ login.php
+   │   ├─ register.php
+   │   ├─ forgot_password.php
+   │   ├─ reset_password.php
+   │   └─ logout.php
+   ├─ admin/                    ← Admin-only pages
+   │   ├─ dashboard.php
+   │   ├─ users.php             ← (next step to build)
+   │   ├─ products_pending.php  ← (next step: approvals)
+   │   ├─ products.php          ← (staff/admin list)
+   │   ├─ product_create.php
+   │   ├─ product_edit.php
+   │   └─ product_delete.php
+   ├─ manager/                  ← Manager-only pages
+   │   ├─ dashboard.php
+   │   ├─ users.php             ← (create seller/customer)
+   │   └─ approvals.php
+   ├─ seller/                   ← Seller-only pages
+   │   ├─ dashboard.php
+   │   ├─ products.php
+   │   ├─ product_create.php
+   │   ├─ product_edit.php
+   │   ├─ product_delete.php
+   │   ├─ orders.php
+   │   └─ wallet.php
+   ├─ account/                  ← Customer-only pages
+   │   ├─ dashboard.php
+   │   ├─ profile.php
+   │   ├─ orders.php
+   │   └─ wallet.php
+   ├─ config/
+   │   ├─ config.php            ← DB + BASE_URL
+   │   └─ auto_parts_shop.sql   ← schema to import
+   ├─ lib/
+   │   ├─ auth_guard.php        ← guards + helpers
+   │   └─ validate.php          ← server-side validators (optional)
+   └─ partials/                 ← header/footer (optional)
